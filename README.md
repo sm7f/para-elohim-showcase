@@ -6,8 +6,9 @@ Este repositório foi organizado no formato vitrine, com **README + imagens**, p
 
 ---
 
-<img width="900px" src="./docs/images/social-preview.png" alt="Preview social do Para Elohim Web"/>
-<img width="900px" src="./docs/images/artist-vinicius.webp" alt="Artista em destaque no Para Elohim Web"/>
+<img width="900px" src="./docs/images/desktop-hero.png" alt="Hero desktop do Para Elohim Web"/>
+<img width="900px" src="./docs/images/desktop-artistas.png" alt="Seção de artistas do Para Elohim Web"/>
+<img width="420px" src="./docs/images/mobile-hero.png" alt="Hero mobile do Para Elohim Web"/>
 
 ---
 
@@ -16,6 +17,8 @@ Este repositório foi organizado no formato vitrine, com **README + imagens**, p
 O **Para Elohim Web** foi pensado como uma base editorial para campanhas, casting, vídeos, lançamentos e narrativa institucional.
 
 A estrutura separa conteúdo, componentes e briefing de forma que o site possa evoluir sem perder consistência visual nem depender de alteração direta no layout a cada atualização de texto.
+
+As capturas usadas aqui vêm da pasta `portfolio-capturas/`, gerada para apresentar a interface em desktop e mobile.
 
 ---
 
